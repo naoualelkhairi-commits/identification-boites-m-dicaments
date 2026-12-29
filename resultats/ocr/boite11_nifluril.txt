@@ -1,5 +1,0 @@
-[face_arriere | easyocr_1_eclairage]
-NIFLURIL acide nitlumique 30 gélules dosées à 250 mg UPSA Laboratolres NIFLURIL acide niflumique 30 gelules dosees a 250 mg UPS٥ Laboratolres
-
-[face_avant | easyocr_1_eclairage]
-&lo 250 -i S aJstuS 30 Lusl نيفلوربل حسامض 30 كبسولة بكل منها 250 ملغ أوبسا النيفليمي محابر

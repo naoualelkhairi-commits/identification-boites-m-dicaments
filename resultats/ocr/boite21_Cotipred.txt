@@ -1,5 +1,0 @@
-[face_arriere | easyocr_1_eclairage]
-20 كوتيبريد بريدنيزولون سىلمرىنزرات مىردىك | 20 ملغ 20
-
-[face_avant | easyocr_1_eclairage]
-Cotipred A 20 mg Cotipred 20

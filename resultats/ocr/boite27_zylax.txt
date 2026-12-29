@@ -1,5 +1,0 @@
-[face_arriere-PC-naoual | easyocr_1_eclairage]
-4l 400 0 ~ LL 8 1 A F R / C - Ph A R ملغ 400 زيسلا ك س موكسيفلوكساسين اقراص ملبسة ؟ [ 8 3 عن طريق الفم آفسربسك - فسار A F R / c - P H A R 8
-
-[face_avant-PC-naoual | easyocr_1_eclairage]
-Zilax Moxifloxacine Y 400 mg 7 [Comprimés pelliculés Voie orale Z9l0x Moxifloxacine ا 400 mg 7 Comprimes pellicules Voie orale آفسربك - فسار AF Rاc-PH A R

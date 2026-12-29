@@ -1,5 +1,0 @@
-[face_arriere | easyocr_1_eclairage]
-Medicament non soumis 0 prescriphion médicale AMM N? 473/17/DMP/21/NRQ 77800110304 Fabricant PIERRE FABRE MEDICAMENT PRODUCTION Site Progipharm Rue du lycée 45500 Gien France Lyy 34 ? 45500 Distribué par / coOPER COOPER PHARMA 41 Mohamed Diouri 20 110 Casablanca Pharmacien Responsable Amina DAOUDI LoLà FLagl JaJl 20 110 &al &iali xLs 6L Rue *9Ji Medicomenl non soumis 0 prescriphion medicols لوصفة طببة دواء 118001"10304 Fabricant PIERRE FABRE MEDICAMENT PRODUCTION Sile Progiphorm Rue du lycee 45500 Gien Fronce دواء للتصنيع بببر اللبسبة موفع بروجبفارم فرنسا 45500 جيين Distribue por / CDUPER COOPER PHARMA 41 Mohamed Diouri 20 110 Cosoblonco Phormacien Responsoble Amina DAOUDI فارما 41. زنفة محمد ديوري 110 20 الدارالببضاء السؤول : أمبنة الصبدلاني خاضع غبر الصنع فابر شارع الموزع Rue كوبر الداودى
-
-[face_avant | easyocr_1_eclairage]
-Tardyferor Fer 80 mg 44> 4ja4 Boite de 30 comprimés pelliculés Voie orale Plerru Fabne Ni Tardyferon Fer 80 mg تارديفيرون حدىد 80 ملغ علبة من فئة 30 فرصاً ملبساً Boile de 30 comprimes pellicules Voie orole غن طرىق ٥٥»ع الم
