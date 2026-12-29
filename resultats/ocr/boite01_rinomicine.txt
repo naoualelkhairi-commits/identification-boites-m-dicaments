@@ -1,0 +1,5 @@
+[face_arriere | easyocr_1_eclairage]
+ALS; 4Lacal 6 زكام حالات نزلة برد سيلان الأنف حمى إرتعاش وتبرد تشنجات عضلية ميسين مسحوق لتحضير الشراب 10 أكياس رينو
+
+[face_avant | easyocr_1_eclairage]
+Etats grippaux Rhume Fièvre Ecoulement nasal Courbatures Refroidissement RINOMICINE 10 sachets Poudre pour solution orale Etats grippaux Rhume Fievre Ecoulement nasal Courbatures Refroidissement RINOMICINE 10 sachets Poudre pour solution orale

@@ -1,0 +1,5 @@
+[face_arriere | easyocr_1_eclairage]
+Lals uej 100 SYNTHEMEDIC 20-22, Rue Zoubelr Bnou El Aouam Roches Noires Casablanca Médicament autorisé NP: 833/16DMP/21 /NRQ FUMAFER 66 mg 100 comprimés pelliculés 6 '178000"180371 ràJl فومافير 200 ملغ فومارات من الحديد ا اأي ما يعادل 66 ملغ 100 قرص مغلف عن طريق SYNIHEMEDIC 20 22, RuO Zoubeir Bnou El Aouom Roches Noires Cosoblonco Medicoment oulorise NP: 833/I6DMPIZINRO FUMAFER 66 mg 10O comprimes pellicules 6 118000"180371 حديدي الفم
+
+[face_avant | easyocr_1_eclairage]
+FUMAFER@ fumarate ferreux 200 mg (équivalent à 66 mg de fer ) 100 comprimés pelliculés voie orale 4al 1 NOMBRE DE Prises PAR JouR MATIN Nidi Daji FUMAFER@ fumoroie ferreux 2OO mg (equivolent d 66 mg de fer ) 100 comprimes pellicules voie orale عات في مدد NONBREDEPRISES PAR JOUR الجر البوم

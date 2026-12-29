@@ -1,0 +1,5 @@
+[face_arriere | easyocr_1_eclairage]
+1000 L 1000 ثنتا 20 فرصبتافائثدا
+
+[face_avant | easyocr_1_eclairage]
+Vita C1OOO AMNE C 20 Comprlmés effervescents Laprophan Vita C1000 AMIE C 20 Comprimes effervescents Loprophan

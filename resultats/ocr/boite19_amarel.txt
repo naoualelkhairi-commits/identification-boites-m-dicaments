@@ -1,0 +1,5 @@
+[face_arriere | easyocr_1_eclairage]
+Amarel Uniquement sur ordonnance - Tableau ^ (Liste Zjy) A J9j? 0 8 1 ; 1 8 8 Lo7 : 26e001 PeR .01 2029 Titulaire d'AMM au Maroc sanofi-aventis Maroc: Route de Rabat RPI, Ain Sebaa , Casablanca, Maroc. Lahcen BOUCHAOUIR Pharmacien Responsable. Nom et adresse du fabricant Maphar Boulevard ALKIMIA N*6 QI-Sidi Bernoussi, Casablana. 3mg 2 Amarel حترم الجرعات الموضوفة Uniquement sur ordonnance - Tableau A (Liste جدول ^ )لانحة بصرف فقط بموجب وصفة طبية 0 ق ؟ ؟ ؟ $ [0/ :26&001 PER.:٥1 22 Titulaire d'AMM au Maroc sanofi aventis Maroc Route de Rabat RP1 Ain Sebaa, Casablanca, Maroc Lahcen BOUCHAOUIR Pharmacien Responsable Nom et adresse du fabricant Maphar Boulevard ALKIMIA N*6 QL Sidi Bernoussi Casablanc 3m8 ج
+
+[face_avant | easyocr_1_eclairage]
+7 1 ; 8 ؟ ؟

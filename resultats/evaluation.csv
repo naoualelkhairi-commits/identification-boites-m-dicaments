@@ -1,0 +1,31 @@
+﻿boite;attendu;lu;etat;score;mot_lu;dosages;nom_ok;dosage_evaluable;dosage_ok;id_complete;certitude_fausse;test
+boite01_rinomicine;Rinomicine;Rinomicine;ok;1.0;rinomicine;[];True;False;False;True;False;False
+boite02_parantal;Parantal;Parantal;ok;1.0;parantal;[(500.0, 'mg')];True;True;True;True;False;False
+boite03_molgam;Molgam;Molgam;warn;1.0;molgam;[(5.0, 'mg')];True;True;False;False;False;False
+boite04_zinaskin;Zinaskin;Zinaskin;ok;1.0;zinaskin;[(45.0, 'mg'), (45.0, 'mg'), (45.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg')];True;True;True;True;False;False
+boite05_physiodose;Physiodose;Physiodose;ok;1.0;physiodose;[];True;False;False;True;False;False
+boite06_rhinofebral;Rhinofebral;Rhinofebral;ok;1.0;rhinofebral;[];True;False;False;True;False;False
+boite07_cicatrizen;Cicatrizen;Cicatrizen;ok;1.0;cicatrizen;[];True;False;False;True;False;False
+boite08_VitaC1000;VitaC1000;VitaC1000;ok;1.0;vitac1000;[];True;False;False;True;False;False
+boite09_Azyter;Azyter;Azyter;ok;1.0;azyter;[(15.0, 'mg'), (15.0, 'mg')];True;True;True;True;False;False
+boite10_zyrdol;Zyrdol;Zyrdol;ok;1.0;zyrdol;[(500.0, 'mg'), (500.0, 'mg'), (500.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg')];True;True;True;True;False;False
+boite11_nifluril;Nifluril;Nifluril;ok;1.0;nifluril;[(250.0, 'mg'), (250.0, 'mg'), (250.0, 'mg')];True;True;True;True;False;False
+boite12_corneregel;Corneregel;Corneregel;ok;1.0;corneregel;[(5.0, '%'), (5.0, '%')];True;False;False;True;False;False
+boite13_fumafer;Fumafer;Fumafer;ok;1.0;fumafer;[(66.0, 'mg'), (200.0, 'mg'), (66.0, 'mg'), (66.0, 'mg'), (200.0, 'mg'), (66.0, 'mg'), (66.0, 'mg'), (100.0, 'mg'), (100.0, 'mg'), (10.0, 'mg')];True;True;True;True;False;False
+boite14_tardyferon;Tardyferon;Tardyferon;ok;1.0;tardyferon;[(80.0, 'mg'), (80.0, 'mg'), (80.0, 'mg'), (44.0, 'mg')];True;True;True;True;False;False
+boite15_stopdolkit;Stopdol kit;Stopdol kit;ok;1.0;stopdol;[];True;False;False;True;False;False
+boite16_eoledual;Eole dual;Eole dual;ok;1.0;eoledual;[(0.2, '%'), (0.2, '%'), (0.2, '%'), (0.2, '%')];True;True;True;True;False;False
+boite17_tobrex;Tobrex;Tobrex;ok;1.0;tobrex;[(0.3, '%'), (0.3, '%'), (0.3, '%'), (0.3, '%')];True;True;True;True;False;False
+boite18_tobradex;Tobradex;Tobradex;ok;1.0;tobradex;[(0.1, '%'), (0.1, '%')];True;True;True;True;False;False
+boite19_amarel;Amarel;Amarel;ok;1.0;amarel;[(3.0, 'mg'), (2.0, 'mg')];True;True;True;True;False;False
+boite20_levthyrox comprime secable;Levthyrox;Levthyrox;ok;0.95;levothyrox;[(50.0, 'ug')];True;True;True;True;False;False
+boite21_Cotipred;Cotipred;Cotipred;ok;1.0;cotipred;[(20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg')];True;True;True;True;False;False
+boite22_bucco thymol;Bucco thymol;Bucco thymol;ok;1.0;buccothymol;[];True;False;False;True;False;False
+boite23_cataflam;Cataflam;Cataflam;ok;1.0;cataflam;[(50.0, 'mg'), (50.0, 'mg'), (50.0, 'mg'), (50.0, 'mg'), (10.0, 'mg')];True;True;True;True;False;False
+boite24_orexivit;Orexivit;Orexivit;ok;1.0;orexivit;[(6.0, 'mg'), (86.0, 'mg'), (83.0, 'mg')];True;False;False;True;False;False
+boite25_duoxol;Duoxol;Duoxol;ok;1.0;duoxol;[(500.0, 'mg'), (2.0, 'mg'), (2.0, 'mg'), (500.0, 'mg'), (2.0, 'mg'), (2.0, 'mg')];True;True;True;True;False;True
+boite26_docivox;Docivox;Docivox;ok;1.0;docivox;[];True;False;False;True;False;True
+boite27_zylax;Zylax;Zylax;ok;1.0;موكسيفلوكساسين;[(400.0, 'mg'), (400.0, 'mg'), (400.0, 'mg'), (7.0, 'mg'), (7.0, 'mg')];True;True;True;True;False;True
+boite28_divido;Divido;Divido;ok;0.91;divid;[(75.0, 'mg')];True;True;True;True;False;True
+boite29_respiranor;Respiranor;Respiranor;ok;1.0;respiranor;[];True;False;False;True;False;True
+boite30_novopred;Novopred;Novopred;ok;1.0;novopred;[(20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg'), (20.0, 'mg')];True;True;True;True;False;True

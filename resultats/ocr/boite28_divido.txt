@@ -1,0 +1,5 @@
+[face_arriere | easyocr_1_eclairage]
+Dvid Diclofenac Sodique 20 Gelules à libération biphasique Voie Orale tabuk 75mg Divid Dicloferac Sodique 20 Gelules 4 liberation biphasique Vole Orale tabuk 75@9
+
+[face_avant | easyocr_1_eclairage]
+952 '75 Yqy ديميدو 20 كبسوله ثالية 75 تبوك ملجم
