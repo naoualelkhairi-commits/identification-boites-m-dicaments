@@ -1,0 +1,14 @@
+# Installation : pip install -r requirements.txt
+opencv-python
+numpy
+pillow
+pandas
+openpyxl
+easyocr
+rembg[cpu]
+flask
+cryptography
+gTTS
+pygame
+# Facultatif : seulement pour les premiers essais avec Tesseract (non utilisé par main.py ni app.py)
+# pytesseract
