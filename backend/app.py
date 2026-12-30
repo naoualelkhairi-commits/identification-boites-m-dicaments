@@ -1,13 +1,14 @@
 # Application mobile (page web) : le telephone prend la photo, le PC analyse, le telephone affiche
 # le message et lit la voix (francais + arabe).
 #
-# Installation (une seule fois, dans le venv) :  pip install flask gTTS
-# Lancement :   python backend/app.py
-#   -> le terminal affiche une adresse du type  http://192.168.1.20:5000
+# Installation (une seule fois, dans le venv) :  pip install flask gTTS cryptography
+# Lancement :   python backend/app.py            (https : obligatoire pour la camera en direct)
+#               python backend/app.py --http     (http : le telephone ouvre son appareil photo)
+#   -> le terminal affiche une adresse du type  https://192.168.1.20:5000
 #   -> ouvre cette adresse dans le navigateur du TELEPHONE (meme Wi-Fi que le PC)
 #
-# Le traitement est celui de main.py (identifier) : detourage, Tesseract, EasyOCR en renfort,
-# comparaison avec medicaments.xlsx. Ce systeme est une aide : il ne remplace pas
+# Le traitement est celui de main.py (identifier) : detourage, redressement, pretraitement, EasyOCR (francais
+# puis arabe), comparaison avec medicaments.xlsx, voix. Ce systeme est une aide : il ne remplace pas
 # la verification par un professionnel de sante.
 import socket
 import sys

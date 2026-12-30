@@ -314,9 +314,9 @@ PHRASES = {
                   "لست متأكدا. يشبه هذا الدواء {nom}. تحقق مع الصيدلي."),
     # nom lu sur la boite mais absent de la liste
     "hors_liste": ("Ce médicament semble être {nom}{dose}, mais il n'est pas dans votre liste. "
-                   "vérifiez avec un pharmacien.",
+                   "Vérifiez avec un pharmacien.",
                    "يبدو أن هذا الدواء هو {nom}{dose}، لكنه غير موجود في قائمتك. "
-                   "، تحقق مع الصيدلي"),
+                   "تحقق مع الصيدلي."),
     "inconnu":   ("Je n'arrive pas à identifier ce médicament. Demandez conseil à un pharmacien.",
                   "لا أستطيع التعرف على هذا الدواء. اطلب نصيحة الصيدلي."),
 }

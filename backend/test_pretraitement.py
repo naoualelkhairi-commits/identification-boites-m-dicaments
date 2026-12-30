@@ -1,3 +1,9 @@
+# Pretraitement de toutes les images (chaine d'evaluation) : correction d'eclairage + binarisation.
+#
+#   python backend/test_pretraitement.py
+#
+# Entree : images_sans_fond/ ou images_redressees/ (cree par redressement.py)
+# Sortie : resultats/pretraitement/<boite>/<face>_1_eclairage.png, _2_sombre.png, _3_clair.png, _4_ocr.png
 from pathlib import Path
 
 import cv2 as cv
@@ -27,7 +33,7 @@ for chemin in sorted(DOSSIER_IMAGES.rglob("*")):
         print("Non lisible :", chemin)
         continue
 
-    # 1. correction d'eclairage + binarisation top-hat/Otsu (texte sombre)
+    # 1. correction d'eclairage (CLAHE) + binarisation adaptative (texte sombre sur fond clair)
     eclairage, binaire_sombre = ameliorer_image(image)
     # 2. meme chose pour le texte clair sur fond colore
     binaire_clair = binarisation_adaptative(eclairage, texte_clair=True)
