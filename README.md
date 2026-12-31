@@ -73,9 +73,8 @@ python backend/main.py dataset/images_medicaments/boite06_rhinofebral --sans-voi
 **Évaluation sur les 30 boîtes** :
 
 ```bash
-Évaluation sur les 30 boîtes :
 
-python backend/etape1_final.py        # détourage        -> images_sans_fond/     ← CETTE LIGNE
+python backend/redressement.py      # détourage        -> images_sans_fond/
 python backend/test_pretraitement.py  # prétraitement    -> resultats/pretraitement/
 python backend/ocr.py                 # lecture du texte -> resultats/ocr/
 python backend/evaluation.py          # taux             -> resultats/evaluation.txt
